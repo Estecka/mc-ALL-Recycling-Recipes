@@ -1,0 +1,59 @@
+{
+	"//": "Only requires recycling recipes",
+	"recipes": {
+		"%s_slab":[
+			["uncraft", "2h", 1],
+			["uncraft", "4", 2]
+		],
+		"(uncut_only)*":[
+			["uncut", 1]
+		],
+		"*":[
+			["uncut", 1],
+			["uncraft", "4", 4]
+		]
+	},
+	"items": {
+		"minecraft": [
+			{
+				"materials": [
+					"calcite",
+					"polished_calcite",
+					"polished_calcite_brick(s)"
+				],
+				"variants": [
+					"%s_slab",
+					"%s_stairs",
+					"%s_wall"
+				]
+			},
+			{
+				"materials":[
+					"calcite"
+				],
+				"variants":[
+					"%s_pillar"
+				]
+			},
+			{
+				"//": "Flavor Cycling",
+				"materials": [
+					"calcite"
+				],
+				"variants": [
+					"polished_%s_bricks",
+					"(uncut_only)polished_%s"
+				]
+			},
+			{
+				"//": "Flavor Cycling",
+				"materials": [
+					"polished_calcite"
+				],
+				"variants": [
+					"(uncut_only)%s_bricks"
+				]
+			}
+		]
+	}
+}

@@ -1,25 +1,26 @@
 name: build
 on:
+  - pull_request
   - workflow_call
   - workflow_dispatch
 
 jobs:
   build:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     steps:
       - name: Install jq
-        uses: dcarbone/install-jq-action@v2.1.0
+        uses: dcarbone/install-jq-action@v4.0.1
         with:
           version: "1.7" # Github's runners still use 1.6 as of writing.
           force: true
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Make executable
         run: chmod +x ./*.sh
       - name: Build
         run: ./build.sh
       - name: Upload artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Artifacts
           path: ./*.zip

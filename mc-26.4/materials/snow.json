@@ -1,0 +1,37 @@
+{
+	"//": "Requires both recycling and cutting recipes.",
+	"recipes":{
+		"%s_slab":[
+			["cut", 2],
+			["uncraft", "2h", 1],
+			["uncraft", "4", 2]
+		],
+		"*":[
+			["cut", 1],
+			["uncut", 1],
+			["uncraft", "4", 4]
+		]
+	},
+	"items": {
+		"minecraft":[
+			{
+				"materials": [
+					"snow(_block)"
+				],
+				"variants": [
+					"%s_bricks"
+				]
+			},
+			{
+				"materials": [
+					"snow_brick(s)"
+				],
+				"variants": [
+					"%s_slab",
+					"%s_stairs",
+					"%s_wall"
+				]
+			}
+		]
+	}
+}
